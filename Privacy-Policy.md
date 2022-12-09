@@ -1,4 +1,4 @@
-One of my main priorities is the privacy of my users. This Privacy Policy document contains types of information that is collected and recorded by aria2-integration and how I use it.
+One of my main priorities is the privacy of my users. This Privacy Policy document contains types of information that is collected by aria2-integration and how I use it.
 
 If you have additional questions or require more information about my Privacy Policy, do not hesitate to contact me.
 
