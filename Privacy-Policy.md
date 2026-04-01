@@ -1,5 +1,3 @@
-# Privacy Policy
-
 **Effective Date:** 2026-03-29
 
 This Privacy Policy describes how **aria2-integration** ("the Extension") collects, uses, stores, and discloses information when you use it.
